@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Proceso de prueba para scdebug: tarda 100 s en terminar para dar tiempo a
+# engancharle strace. Uso: ./proceso_prueba.sh [-h | -r]
+
 sleep 100
 
 if [[ "$1" == "-h" || "$1" == "--help" ]]; then
