@@ -4,7 +4,7 @@
 #include <iostream>
 #include <vector>
 #include <cstring> 
-// Gestion de errores          
+// Gestión de errores          
 #include <cerrno>
 #include <sys/types.h>
 // Comandos

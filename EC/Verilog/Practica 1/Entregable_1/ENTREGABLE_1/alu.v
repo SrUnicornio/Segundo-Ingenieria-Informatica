@@ -40,6 +40,6 @@ endmodule
  * iverilog iverilog -o alu alu_tb.v alu.v mux2_4.v compl1.v sum4.v fa_v1.v ul4.v cl.v mux4_1.v
  * iverilog iverilog -o alu alu_tb.v alu.v mux2_4.v compl1.v sum4_v2.v ul4.v cl.v mux4_1.v
  * vvp alu | grep -E -A10 "ERROR|operaciones" | grep -v OK > error.txt
- * Rediriigimos la salida a un fichero para poder analizarla solo con los errores en caso de que los haya
+ * Redirigimos la salida a un fichero para poder analizarla solo con los errores en caso de que los haya
  * Visualizamos los resultados: gtkwave alu.vcd
 */

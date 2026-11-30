@@ -122,7 +122,7 @@ void Usage() {
  * @param flags Flags de apertura.
  * @param mode Modo de apertura.
  * @return Descriptor de fichero abierto.
- * @note Si se produce un error, se devuelve un objeto con el campo error_code con el codigo de error.
+ * @note Si se produce un error, se devuelve un objeto con el campo error_code con el código de error.
 */
 open_file_result open_file(const std::string &path, int flags, mode_t mode) {
   int fd = open(path.c_str(), flags, mode);
@@ -137,8 +137,8 @@ open_file_result open_file(const std::string &path, int flags, mode_t mode) {
  * @brief Lee un fichero.
  * @param fd Descriptor de fichero.
  * @param buffer Buffer donde se almacena el contenido del fichero.
- * @return Codigo de error.
- * @note Si se produce un error, se devuelve un objeto con el campo error_code con el codigo de error.
+ * @return Código de error.
+ * @note Si se produce un error, se devuelve un objeto con el campo error_code con el código de error.
 */
 std::error_code read_file(int fd, std::vector<uint8_t> &buffer) {
   ssize_t bytes_read = read(fd, buffer.data(), buffer.size());
@@ -153,7 +153,7 @@ std::error_code read_file(int fd, std::vector<uint8_t> &buffer) {
  * @brief Escribe un fichero.
  * @param fd Descriptor de fichero.
  * @param buffer Buffer con los datos a escribir.
- * @return Codigo de error.
+ * @return Código de error.
  * @note Si se produce un error, se devuelve un objeto con el campo error_code con el código de error.
 */
 std::error_code write_file(int fd, const std::vector<uint8_t>& buffer) {
@@ -165,12 +165,12 @@ std::error_code write_file(int fd, const std::vector<uint8_t>& buffer) {
 }
 
 /**
- * @brief Crear una direccion IP.
- * @param ip_address Direccion IP.
+ * @brief Crear una dirección IP.
+ * @param ip_address Dirección IP.
  * @param port Puerto.
- * @return Direccion IP.
- * @note Si no se especifica una direccion IP, se devuelve un objeto vacio.
- * @note Si se produce un error, se devuelve un objeto con el campo error_code con el codigo de error.
+ * @return Dirección IP.
+ * @note Si no se especifica una dirección IP, se devuelve un objeto vacío.
+ * @note Si se produce un error, se devuelve un objeto con el campo error_code con el código de error.
 */
 std::optional<sockaddr_in> make_ip_address(const std::optional<std::string> &ip_address, uint16_t port = 0) {
   if (!ip_address) {
@@ -188,10 +188,10 @@ return address;
 
 /**
  * @brief Crea un socket.
- * @param address Direccion IP.
+ * @param address Dirección IP.
  * @return Descriptor de fichero del socket.
- * @note Si no se especifica una direccion IP, se crea un socket de tipo AF_INET.
- * @note Si se produce un error, se devuelve un objeto con el campo error_code con el codigo de error.
+ * @note Si no se especifica una dirección IP, se crea un socket de tipo AF_INET.
+ * @note Si se produce un error, se devuelve un objeto con el campo error_code con el código de error.
 */
 make_socket_result make_socket(std::optional<sockaddr_in> address = std::nullopt) {
   int fd;
@@ -204,12 +204,12 @@ make_socket_result make_socket(std::optional<sockaddr_in> address = std::nullopt
 }
 
 /**
- * @brief Envia un mensaje a una direccion IP.
+ * @brief Envía un mensaje a una dirección IP.
  * @param fd Descriptor de fichero del socket.
  * @param message Mensaje a enviar.
- * @param address Direccion IP.
- * @return Codigo de error.
- * @note Si se produce un error, se devuelve un objeto con el campo error_code con el codigo de error.
+ * @param address Dirección IP.
+ * @return Código de error.
+ * @note Si se produce un error, se devuelve un objeto con el campo error_code con el código de error.
 */
 std::error_code send_to(int fd, const std::vector<uint8_t> &message, const sockaddr_in& address) {
   ssize_t bytes_sent = sendto(fd, message.data(), message.size(), 0, 
@@ -222,12 +222,12 @@ std::error_code send_to(int fd, const std::vector<uint8_t> &message, const socka
 }
 
 /**
- * @brief Recibe un mensaje de una direccion IP.
+ * @brief Recibe un mensaje de una dirección IP.
  * @param fd Descriptor de fichero del socket.
  * @param message Mensaje a enviar.
- * @param address Direccion IP.
- * @return Codigo de error.
- * @note Si se produce un error, se devuelve un objeto con el campo error_code con el codigo de error.
+ * @param address Dirección IP.
+ * @return Código de error.
+ * @note Si se produce un error, se devuelve un objeto con el campo error_code con el código de error.
 */
 std::error_code receive_from(int sock_fd, std::vector<uint8_t>& message, sockaddr_in& address) {
   socklen_t addr_len = sizeof(address);
@@ -259,9 +259,9 @@ std::string getenv(const std::string& name) {
 }
 
 /**
- * @brief Envia un mensaje a una direccion IP.
+ * @brief Envía un mensaje a una dirección IP.
  * @param filename Nombre del archivo.
- * @return Codigo de error.
+ * @return Código de error.
 */
 std::error_code netcp_send_file(const std::string& filename) {
   open_file_result result = open_file(filename, O_RDONLY, 0);
@@ -329,9 +329,9 @@ std::error_code netcp_send_file(const std::string& filename) {
 }
 
 /**
- * @brief Recibe un mensaje de una direccion IP.
+ * @brief Recibe un mensaje de una dirección IP.
  * @param filename Nombre del archivo.
- * @return Codigo de error.
+ * @return Código de error.
 */
 std::error_code netcp_receive_file(const std::string& filename) {
   open_file_result result_fd = open(filename.c_str(), O_WRONLY | O_CREAT | O_TRUNC, S_IRUSR | S_IWUSR); // S_I asegura tener permisos de lectura y estructura
@@ -385,7 +385,7 @@ std::error_code netcp_receive_file(const std::string& filename) {
 }
 
 /**
- * @brief Envia un comando a una direccion IP.
+ * @brief Envía un comando a una dirección IP.
  * @param args Argumentos del comando.
  * @param mode Modo de redireccionamiento.
 */
@@ -448,7 +448,7 @@ std::error_code netcp_send_command(std::vector<std::string> args, subprocess::st
 }
 
 /**
- * @brief Recibe un comando de una direccion IP.
+ * @brief Recibe un comando de una dirección IP.
  * @param args Argumentos del comando.
  * @param mode Modo de redireccionamiento.
 */
@@ -514,7 +514,7 @@ std::error_code netcp_receive_command(std::vector<std::string> args, subprocess:
  * @param signal Señal.
  */
 void signal_err(int signal) {
-   // mensge netcp: Terminación por señal <signal> con write
+   // mensaje netcp: Terminación por señal <signal> con write
     const char* type_signal = strsignal(signal);
     const std::string kMessage = std::format("netcp: Terminación por señal ({}): {}\n", signal, type_signal);
     

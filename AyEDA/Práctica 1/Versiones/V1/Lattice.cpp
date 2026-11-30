@@ -2,7 +2,7 @@
  * Universidad de La Laguna
  * Escuela Superior de Ingeniería y Tecnología
  * Grado en Ingeniería Informática
- * Asigantura: Algoritmos y Estructuras de Datos Avanzadas
+ * Asignatura: Algoritmos y Estructuras de Datos Avanzadas
  *
  * @date: 03 FEB 2024
  * @author:
@@ -52,7 +52,7 @@ void Lattice::Load(const std::string &filename)
   if (line.size() != size_)
   {
     std::cout << "The size of the lattice does not match the size of the file." << std::endl;
-    std::cout << "The lattice will be comleted with zeros or truncated." << std::endl;
+    std::cout << "The lattice will be completed with zeros or truncated." << std::endl;
     std::cout << "Do you want to continue? (y/n) ";
     char answer;
     std::cin >> answer;

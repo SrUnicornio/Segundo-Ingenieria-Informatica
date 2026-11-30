@@ -4,7 +4,7 @@
 #include <iostream>
 #include <vector>
 #include <cstring> 
-// Gestion de errores          
+// Gestión de errores          
 #include <cerrno>
 #include <expected>
 #include <optional>
@@ -13,12 +13,12 @@
 #include <sys/types.h>
 #include <sys/socket.h>       
 #include <netinet/in.h>
-// Gestion de archivos
+// Gestión de archivos
 #include <fcntl.h>
 #include <sys/stat.h>
 #include <unistd.h>
 #include <experimental/scope>
-// Creacion y gestion de direciones
+// Creación y gestión de direcciones
 #include <arpa/inet.h>
 // Comandos
 #include "netcp_comando.hpp"

@@ -20,7 +20,7 @@
 #include <regex>
 #include <string>
 
-#include "../lib/funcions_main.h"
+#include "../lib/functions_main.h"
 
 /**
  * @brief Función que muestra el uso del programa

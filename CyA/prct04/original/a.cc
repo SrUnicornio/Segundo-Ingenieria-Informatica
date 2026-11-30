@@ -1,5 +1,5 @@
 /**
- * Codigo ejemplo para la práctica 4 de CyA
+ * Código ejemplo para la práctica 4 de CyA
  */
 #include <iostream>
 #include <string>

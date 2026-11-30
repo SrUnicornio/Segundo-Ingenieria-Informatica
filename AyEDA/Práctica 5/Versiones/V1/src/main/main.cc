@@ -28,7 +28,7 @@
  * make
 */
 
-#include "Ordenation_Algorithms.h"
+#include "Sorting_Algorithms.h"
 
 int main(int argc, const char *const argv[])
 {
@@ -45,7 +45,7 @@ int main(int argc, const char *const argv[])
   NIF *sequence = new NIF[options->sequenceSize];
   int n = options->sequenceSize;
 
-  std::cout << "Initialazing sequence...\n";
+  std::cout << "Initializing sequence...\n";
   initilazingSequence(sequence, n, *options);
 
   StaticSequence<NIF> sequenceObj(sequence, n);

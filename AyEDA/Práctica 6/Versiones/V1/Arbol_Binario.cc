@@ -12,7 +12,7 @@
 
 #include <ctime>
 #include <cstdlib>
-#include "Albol_Binario.h"
+#include "Arbol_Binario.h"
 
 
 int main(int argc, const char *const argv[])

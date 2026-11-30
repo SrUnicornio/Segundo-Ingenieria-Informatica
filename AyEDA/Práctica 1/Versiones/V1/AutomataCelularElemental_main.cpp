@@ -2,7 +2,7 @@
  * Universidad de La Laguna
  * Escuela Superior de Ingeniería y Tecnología
  * Grado en Ingeniería Informática
- * Asigantura: Algoritmos y Estructuras de Datos Avanzadas
+ * Asignatura: Algoritmos y Estructuras de Datos Avanzadas
  *
  * @date: 03 FEB 2024
  * @author: 
@@ -13,7 +13,7 @@
   -border: Border type (open or periodic). Default value is open.
   -v: Value of the border cells. (Only for open borders). Default value is 0.
   -init: Initial state of the lattice. If not specified, the initial state will be a single cell in the middle of the lattice with state 1. (Optional)
-  In case don't recive '-init' parameter, the program will set the state of the cells in the middle of the lattice to 1 in the case of an even number of cells, and set the state of the cell in the middle of the lattice to 1 in the case of an odd number of cells.
+  In case don't receive '-init' parameter, the program will set the state of the cells in the middle of the lattice to 1 in the case of an even number of cells, and set the state of the cell in the middle of the lattice to 1 in the case of an odd number of cells.
  */
 
 #include "AutomataCelularElemental.hpp"

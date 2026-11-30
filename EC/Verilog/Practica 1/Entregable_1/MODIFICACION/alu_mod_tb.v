@@ -51,13 +51,13 @@ begin
 		t_l = t_l + 1;
 	end
 	$display("Encontradas %d operaciones erroneas", errores);
-  	//fin simulacion
+  	//fin simulación
   	$finish;
 end
 
 // Tarea para hacer la comprobación automática de resultados
 task check;
-reg [4:0] expected_R; // Como 'expected_R' es de 5 bits, el bit más signicicativo es el que se comaria como carry*/
+reg [4:0] expected_R; // Como 'expected_R' es de 5 bits, el bit más significativo es el que se tomaría como carry*/
 reg expected_z, expected_c, expected_s;
 
 begin
@@ -86,19 +86,19 @@ begin
 			2'b00: expected_R = t_A + t_cin;
 			2'b01: expected_R = (t_A ^4'b1111) + 4'b0001 + t_cin; // complemento a 2 de A
 			2'b10: expected_R = t_A + t_B + t_cin;
-			2'b11: expected_R = (t_B ^ 4'b1111) + t_cin; // El t_B ^ 4'b1111 es el complemento a 1 de B, el oprador ^ es un xor
+			2'b11: expected_R = (t_B ^ 4'b1111) + t_cin; // El t_B ^ 4'b1111 es el complemento a 1 de B, el operador ^ es un xor
 																										
 			default: $display("ERROR. Valor no esperado para t_Op: %b", t_Op);
 		endcase
 		expected_c = expected_R[4];
 		expected_s = expected_R[3];
-		// generacion señales error específicas operaciones aritmeticas
+		// generación señales error específicas operaciones aritméticas
 		error_s = (expected_s !== t_s);
 	 	error_c = (expected_c !== t_c);
 	end
 
 	expected_z = ~| expected_R[3:0];
-	// generacion señales error generales para toda la ALU
+	// generación señales error generales para toda la ALU
 	error_R = (expected_R[3:0] !== t_R); 
 	error_z = (expected_z !== t_z);
 	error = error_R | error_z | error_s | error_c;

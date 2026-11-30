@@ -2,12 +2,12 @@
  * Universidad de La Laguna
  * Escuela Superior de Ingeniería y Tecnología
  * Grado en Ingeniería Informática
- * Asigantura: Algoritmos y Estructuras de Datos Avanzadas
+ * Asignatura: Algoritmos y Estructuras de Datos Avanzadas
  *
  * @date: 12 FEB 2024
  * @author: 
  * @file: JuegoDeLaVida_main.cpp
- * @brief Implemtation of game od live
+ * @brief Implementation of game od live
  * */
 #include "../include/JuegoDeLaVida.hpp"
 

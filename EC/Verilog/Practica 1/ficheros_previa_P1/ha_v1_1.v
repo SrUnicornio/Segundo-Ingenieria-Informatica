@@ -1,4 +1,4 @@
-//Semisumador de dos entradas de 1 bit realizado a partir de puertas, Notacion vieja
+//Semisumador de dos entradas de 1 bit realizado a partir de puertas, Notación vieja
 
 module ha_v1_1(sum, carry, a, b);
 output wire sum, carry;

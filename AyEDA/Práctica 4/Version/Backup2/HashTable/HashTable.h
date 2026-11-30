@@ -1,8 +1,8 @@
 #ifndef __HASHTABLE_H__
 #define __HASHTABLE_H__
 
-#include "../DispersionFuntion/DispecionFuntion.h"
-#include "../EsplorationFuntion/ExplorationFuntion.h"
+#include "../DispersionFunction/DispersionFunction.h"
+#include "../ExplorationFunction/ExplorationFunction.h"
 #include "../Sequence/Sequence.h"
 #include "../includespath.h"
 

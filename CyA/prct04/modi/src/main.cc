@@ -17,7 +17,7 @@
  *     - Añadida la gestión de argumentos
  */
 
-#include "../lib/funcions_main.h"
+#include "../lib/functions_main.h"
 
 int main(int argc, char* argv[]) {
   Arguments args;

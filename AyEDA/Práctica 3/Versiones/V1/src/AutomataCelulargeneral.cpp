@@ -156,7 +156,7 @@ void handle_dimension(const program_options &options)
       if (options.border == "open")
       {
         Lattice1D_open lattice1(position1, *factory, options.border, options.v.value_or(kDead));
-        // Poner las celulas en el estado inicial de forma aleatoria o manual
+        // Poner las células en el estado inicial de forma aleatoria o manual
         char answer;
         std::cout << "Do you want to set the cells manually? (y/n): ";
         std::cin >> answer;

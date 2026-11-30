@@ -2,7 +2,7 @@
 #define __EXPLORATIONFUNTION_H__
 
 #include "../includespath.h"
-#include "../DispersionFuntion/DispecionFuntion.h"
+#include "../DispersionFunction/DispersionFunction.h"
 
 // Abstract base class for exploration functions
 template <typename Key>

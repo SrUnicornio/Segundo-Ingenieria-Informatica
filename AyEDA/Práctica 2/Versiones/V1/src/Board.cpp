@@ -2,7 +2,7 @@
  * Universidad de La Laguna
  * Escuela Superior de Ingeniería y Tecnología
  * Grado en Ingeniería Informática
- * Asigantura: Algoritmos y Estructuras de Datos Avanzadas
+ * Asignatura: Algoritmos y Estructuras de Datos Avanzadas
  *
  * @date: 12 FEB 2024
  * @author: 

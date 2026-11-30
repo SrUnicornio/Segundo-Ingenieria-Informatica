@@ -13,7 +13,7 @@
  *
  * Historial de versiones
  *   17/09/2025 - Creación y documentación
- *   15/10/2025 - Actualización de la documentación y eliminación de metodos innecesarios
+ *   15/10/2025 - Actualización de la documentación y eliminación de métodos innecesarios
  */
 
 #ifndef CHAIN_H_

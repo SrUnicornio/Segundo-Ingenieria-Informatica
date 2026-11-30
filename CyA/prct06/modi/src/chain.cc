@@ -18,7 +18,7 @@
  *     - Implementación de métodos de la clase
  *     - Sobrecarga de operadores y control de errores
  *  15/10/2025
- *     - Actualización de la documentación y eliminación de metodos innecesarios
+ *     - Actualización de la documentación y eliminación de métodos innecesarios
  */
 
 #include "../lib/chain.h"

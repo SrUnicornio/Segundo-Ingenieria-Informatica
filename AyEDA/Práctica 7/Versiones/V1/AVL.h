@@ -12,7 +12,7 @@ class AVL : public ABB<Key>
 private:
   NodoAVL<Key> *raiz;
 
-  // Busqueda
+  // Búsqueda
   bool searchNode(NodoAVL<Key> *node, Key data) const
   {
     if (node == nullptr)
@@ -94,7 +94,7 @@ private:
     }
   }
 
-  // rotationes
+  // rotaciones
   void rotationLL(NodoAVL<Key> *&node)
   {
     if (showTrace)

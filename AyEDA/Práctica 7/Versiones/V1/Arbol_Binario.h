@@ -32,7 +32,7 @@ struct program_options
  */
 void Usage()
 {
-  std::cout << "Usage: ./Albol_Binario\n";
+  std::cout << "Usage: ./Arbol_Binario\n";
   std::cout << "-ab <abe|abb|avl> : to select the type of binary tree\n";
   std::cout << "-init <i> [s][f] : to select the initialization method\n";
   std::cout << "\t i = manual\n";

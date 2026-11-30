@@ -33,7 +33,7 @@ Cada archivo sigue el formato `.fa` esperado por el programa.
 3. `dfa_error_3.fa` – Símbolo no pertenece al alfabeto.  
 4. `dfa_error_4.fa` – Estado destino vacío.  
 5. `dfa_error_5.fa` – Más transiciones de las declaradas.
-6. `dfa_error_6.fas` – Erorr en la extención del archivo
+6. `dfa_error_6.fas` – Error en la extención del archivo
 7. `dfa_error_7.fa` – Menos transiciones de los declarados
 8. `dfa_error_8.fa` – Menos estados de los declarados
 9. `dfa_error_9.fa` – Más estados de los declarados
@@ -57,7 +57,7 @@ Cada archivo sigue el formato `.fa` esperado por el programa.
 3. `nfa_error_3.fa` – Símbolo no pertenece al alfabeto.  
 4. `nfa_error_4.fa` – Estado destino vacío.  
 5. `nfa_error_5.fa` – Más transiciones de las declaradas.
-6. `nfa_error_6.fas` – Erorr en la extención del archivo
+6. `nfa_error_6.fas` – Error en la extención del archivo
 7. `nfa_error_7.fa` – Menos transiciones de los declarados
 8. `nfa_error_8.fa` – Menos estados de los declarados
 9. `nfa_error_9.fa` – Más estados de los declarados

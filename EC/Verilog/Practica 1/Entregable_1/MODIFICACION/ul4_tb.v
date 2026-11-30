@@ -63,7 +63,7 @@ begin
     #5;
   end
     
-  $finish;  //fin simulacion
+  $finish;  //fin simulación
 
 end
 endmodule

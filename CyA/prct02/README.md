@@ -1,5 +1,5 @@
 # Practica 02: Strings
-Repositorio de la practica 2 de la asignatura de Computacion y Algoritmos (CyA) del grado de Ingenieria Informatica en la Universidad de La Laguna (ULL).
+Repositorio de la practica 2 de la asignatura de Computación y Algoritmos (CyA) del grado de Ingenieria Informatica en la Universidad de La Laguna (ULL).
 ## Autor
 - Álvaro Pérez Ramos
 
@@ -20,7 +20,7 @@ Repositorio de la practica 2 de la asignatura de Computacion y Algoritmos (CyA) 
    ```
 
 ## Compilación
- Se ha usado `cmake` para la compilacion de esta práctica
+ Se ha usado `cmake` para la compilación de esta práctica
 ```bash
 mkdir -p build
 cd build

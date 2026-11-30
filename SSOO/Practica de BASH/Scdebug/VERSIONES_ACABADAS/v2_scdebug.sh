@@ -134,7 +134,7 @@ Launch_Strace()
 }
 
 
-# Fuinción STO() para ejecutar strace con las opciones $OPCIONES_STO
+# Función STO() para ejecutar strace con las opciones $OPCIONES_STO
 STO()
 {
   if [[ -x "$PROGS" || $(command -v "$PROGS") ]]; then
@@ -272,7 +272,7 @@ Matar_Porcesos()
   fi
 }
 
-# Finución Show_Process_Info() para mostrar los procesos del usuario
+# Función Show_Process_Info() para mostrar los procesos del usuario
 Show_Process_Info() 
 {
   # Muestra los procesos del usuario

@@ -50,7 +50,7 @@ begin
 		t_l = t_l + 1;
 	end
 	$display("Encontradas %d operaciones erroneas", errores);
-  	//fin simulacion
+  	//fin simulación
   	$finish;
 end
 
@@ -90,13 +90,13 @@ begin
 		endcase
 		expected_c = expected_R[4];
 		expected_s = expected_R[3];
-		// generacion señales error específicas operaciones aritmeticas
+		// generación señales error específicas operaciones aritméticas
 		error_s = (expected_s !== t_s);
 	 	error_c = (expected_c !== t_c);
 	end
 
 	expected_z = ~| expected_R[3:0];
-	// generacion señales error generales para toda la ALU
+	// generación señales error generales para toda la ALU
 	error_R = (expected_R[3:0] !== t_R); 
 	error_z = (expected_z !== t_z);
 	error = error_R | error_z | error_s | error_c;

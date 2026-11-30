@@ -1,4 +1,4 @@
-// Celda logica
+// Celda lógica
 
 module cl(output wire out, input wire a, b, input wire [1:0] S);
 

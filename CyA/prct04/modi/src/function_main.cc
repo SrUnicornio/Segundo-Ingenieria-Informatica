@@ -18,7 +18,7 @@
 
 #include <regex>
 
-#include "../lib/funcions_main.h"
+#include "../lib/functions_main.h"
 
 const std::string kUsageMessage =
     "Usage: ./code_analyzer input_file.cc output_file.txt\n"

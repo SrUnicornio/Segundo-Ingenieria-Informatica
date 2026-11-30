@@ -91,7 +91,7 @@ class Grammar {
 
   Symbol GenerateNewNonTerminal();
 
-  // Modi elim producniones unitarias
+  // Modi elim producciones unitarias
   void RemoveUnitProductions();
 };
 

@@ -3,7 +3,7 @@
 #include <fstream>
 
 #include "../lib/code_structure.h"
-#include "../lib/funcions_main.h"
+#include "../lib/functions_main.h"
 
 // Helper to write a temporary file and return its name
 static std::string WriteTempFile(const std::string& content,

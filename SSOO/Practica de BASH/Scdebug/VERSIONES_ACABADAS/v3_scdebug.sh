@@ -79,7 +79,7 @@ Usage ()
   -rm                     Elimina el directorio .scdebug/PROG con sus archivos. 
                           Si no se pasa ningún programa o comando se muestra eliminará todo el contenido del directorio .scdebug/*
   ${SEPARADOR}
-  ${TEXT_BOLD}Sintaxis para activar opciones excluyentes salvo para -h y -k ${TEXT_BLUE}'scdegug [-h] [-k] -S commName prog [arg...]' 'scdebug [-h] [-k] -g | -gc | -ge [-inv]'${TEXT_RESET} 
+  ${TEXT_BOLD}Sintaxis para activar opciones excluyentes salvo para -h y -k ${TEXT_BLUE}'scdebug [-h] [-k] -S commName prog [arg...]' 'scdebug [-h] [-k] -g | -gc | -ge [-inv]'${TEXT_RESET} 
   -S commName             La opción -S va acompañada obligatoriamente de un nombre de comando commName, que usaremos para forzar el nombre de comando de nuestro proceso monitorizado. 
                           Además es obligatorio especificar una programa a ejecutar con sus posibles argumentos: prog [arg ...]
 
@@ -148,7 +148,7 @@ Launch_Strace()
   fi
 }
 
-# Fuinción STO() para ejecutar strace con las opciones $OPCIONES_STO
+# Función STO() para ejecutar strace con las opciones $OPCIONES_STO
 STO()
 {
   if [[ -x "$PROGS" || $(which "$PROGS") ]]; then
@@ -286,7 +286,7 @@ Matar_Porcesos()
   fi
 }
 
-# Funución Show_Process_Info() para mostrar los procesos del usuario
+# Función Show_Process_Info() para mostrar los procesos del usuario
 Show_Process_Info() 
 {
   # Muestra los procesos del usuario

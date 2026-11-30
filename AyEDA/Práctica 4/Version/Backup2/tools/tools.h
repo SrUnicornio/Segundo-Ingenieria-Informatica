@@ -2,7 +2,7 @@
 #define __TOOLS_H__
 
 #include "../includespath.h"
-#include "../HashTable/HasTable.h"
+#include "../HashTable/HashTable.h"
 
 struct program_options
 {

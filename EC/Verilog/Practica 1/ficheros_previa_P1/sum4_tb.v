@@ -1,8 +1,8 @@
-// Testbench para sumador con prediccion de acarreo
-`timescale 1 ns / 10 ps //Directiva que fija la unidad de tiempo de simulacion y el del paso de simulacion
+// Testbench para sumador con predicción de acarreo
+`timescale 1 ns / 10 ps //Directiva que fija la unidad de tiempo de simulación y el del paso de simulación
 module sum4_tb;
 
-//declaracion de senales
+//declaracion de señales
 reg[3:0] test_A, test_B;
 reg test_c_in;
 wire[3:0] test_S;
@@ -42,7 +42,7 @@ begin
   test_B = 4'b1010;
   # 20;
   
-  //fin simulacion
+  //fin simulación
   $finish;
 end
 

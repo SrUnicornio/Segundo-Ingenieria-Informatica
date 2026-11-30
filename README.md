@@ -4,6 +4,9 @@
 
 Prácticas de las asignaturas de 2.º curso: estructuras de datos avanzadas, teoría de autómatas y lenguajes formales, diseño hardware en Verilog y programación de sistemas (Bash, procesos y *sockets*). Cada asignatura está en su propia carpeta.
 
+> [!IMPORTANT]
+> Estas prácticas son trabajo original de Álvaro Pérez Ramos, entregado y evaluado en su momento: las fechas constan en el historial de commits. Se publican como portfolio. Puedes consultarlas para aprender, pero **entregarlas, total o parcialmente, como trabajo propio en una asignatura es plagio**.
+
 ## Asignaturas
 
 | Asignatura | Carpeta | Contenido | Tecnologías |

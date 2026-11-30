@@ -6,7 +6,7 @@
  * Algoritmos y Estructuras de Datos
  * Práctica 5: Algoritmos de ordenación
  * 
- * @file Ordenation_Algorithms.h
+ * @file Sorting_Algorithms.h
  * @author 
  * @date 02 MAR 2024
  * @brief Fichero de cabecera para los algoritmos de ordenación
@@ -34,7 +34,7 @@
 // Class SortMethod
 #include "../SortMethod/SortMethod.h"
 
-// Cuadratic sort methods
+// Quadratic sort methods
 #include "../SortAlgorithm/QuadraticSorts.h"
 
 // Logarithmic sort methods

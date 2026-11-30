@@ -86,7 +86,7 @@ home_space()
 
 var_stats () 
 {
-  # Mostar un encavezado "Estadisticas en /var" 
+  # Mostrar un encabezado "Estadísticas en /var" 
   echo "$SEPARADOR_"
   echo "${TEXT_BOLD}Función var_stats${TEXT_RESET}"
   echo "$SEPARADOR_"

@@ -17,7 +17,7 @@
  * 1) Añadir helpers bien nombrados en `function_main.cc` (o en un nuevo
  *    fichero helpers) con la firma:
  *       bool DetectSomething(const std::string& line, X& out, int line_number)
- *    y exponer su prototipo en `lib/funcions_main.h` si deben usarse desde
+ *    y exponer su prototipo en `lib/functions_main.h` si deben usarse desde
  *    otros módulos.
  *
  * 2) Para cada detector: escribir tests unitarios (GoogleTest) en
@@ -105,7 +105,7 @@
  * Registrar nombre y línea. Detectar si la definición continúa con '{'
  * y si tiene visibilidades públicas/privadas, podría extraerse recortando
  * hasta la llave y luego recogiendo hasta la '};' final (requiere seguimiento
- * multilinea: contar llaves y acumular).
+ * multilínea: contar llaves y acumular).
  *
  * ---------- PRUEBAS SUGERIDAS
  * tests/test_modificaciones.cpp

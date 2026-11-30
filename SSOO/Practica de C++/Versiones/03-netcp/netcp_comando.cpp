@@ -24,7 +24,7 @@ bool subprocess::is_alive() {
 
 /**
  * @brief Ejecuta el comando.
- * @return std::error_code con el codigo de error.
+ * @return std::error_code con el código de error.
  */
 std::error_code subprocess::exec() {
   int fds[2];
@@ -34,17 +34,17 @@ std::error_code subprocess::exec() {
   if (pid_ == 0) {
     switch (redircted_io_) {
       case subprocess::stdio::in:
-        dup2(fds[0], STDIN_FILENO); // redirigir la entrada estandar al pipe
+        dup2(fds[0], STDIN_FILENO); // redirigir la entrada estándar al pipe
         break;
       case subprocess::stdio::out:
-        dup2(fds[1], STDOUT_FILENO); // redirigir la salida estandar al pipe
+        dup2(fds[1], STDOUT_FILENO); // redirigir la salida estándar al pipe
         break;
       case subprocess::stdio::err:
-        dup2(fds[1], STDERR_FILENO); // redirigir la salida estandar al pipe
+        dup2(fds[1], STDERR_FILENO); // redirigir la salida estándar al pipe
         break;
       case subprocess::stdio::out_err:
-        dup2(fds[1], STDOUT_FILENO); // redirigir la salida estandar al pipe
-        dup2(fds[1], STDERR_FILENO); // redirigir la salida estandar al pipe
+        dup2(fds[1], STDOUT_FILENO); // redirigir la salida estándar al pipe
+        dup2(fds[1], STDERR_FILENO); // redirigir la salida estándar al pipe
     }
     close(fds[0]);  // cerrar el descriptor de lectura del pipe
     close(fds[1]);  // cerrar el descriptor de escritura del pipe
@@ -87,7 +87,7 @@ std::error_code subprocess::exec() {
 
 /**
  * @brief Espera a que el proceso hijo termine.
- * @return std::error_code con el codigo de error.
+ * @return std::error_code con el código de error.
  */
 std::error_code subprocess::wait() {
   if (pid_ == -1) {
@@ -109,7 +109,7 @@ std::error_code subprocess::wait() {
 
 /**
  * @brief Mata al proceso hijo.
- * @return std::error_code con el codigo de error.
+ * @return std::error_code con el código de error.
  */
 std::error_code subprocess::killprocess() {
   if (pid_ == -1) {

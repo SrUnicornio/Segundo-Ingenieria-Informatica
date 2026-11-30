@@ -2,12 +2,12 @@
  * Universidad de La Laguna
  * Escuela Superior de Ingeniería y Tecnología
  * Grado en Ingeniería Informática
- * Asigantura: Algoritmos y Estructuras de Datos Avanzadas
+ * Asignatura: Algoritmos y Estructuras de Datos Avanzadas
  *
  * @date: 12 FEB 2024
  * @author: 
  * @file Cell.cpp
- * @brief Definiton of methods of the class Cell
+ * @brief Definition of methods of the class Cell
  * 
  * */
 

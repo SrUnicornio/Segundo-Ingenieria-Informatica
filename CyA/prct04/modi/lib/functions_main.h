@@ -8,7 +8,7 @@
  *
  * @author 
  * @date 03/10/2025
- * @file funcions_main.h
+ * @file functions_main.h
  * @brief Fichero que contiene las funciones del main
  *
  * Historial de versiones
