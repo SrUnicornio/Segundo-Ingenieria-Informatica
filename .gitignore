@@ -30,3 +30,22 @@
 *.exe
 *.out
 *.app
+
+# Compilación con CMake
+build/
+
+# Simulaciones de Verilog (se regeneran al simular)
+*.vcd
+
+# Entregas comprimidas
+*.zip
+*.tar.gz
+*.rar
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.~lock*
